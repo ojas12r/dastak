@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dastak: calls before the technician knocks</title>
+    <meta
+      name="description"
+      content="Dastak phones customers the evening before a repair visit, in Hindi or English, and builds tomorrow’s schedule. Answer the phone and see."
+    />
+    <meta name="theme-color" content="#1b1f4b" />
+    <meta property="og:title" content="Dastak: calls before the technician knocks" />
+    <meta
+      property="og:description"
+      content="An evening of fifteen phone calls, and the schedule they build."
+    />
+    <meta property="og:image" content="./card.jpg" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <script>
+      // Cover the page while the 3D scene loads, but never for long and never where it cannot run.
+      (function (c) {
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (!document.createElement('canvas').getContext('webgl2')) return c.add('flat');
+        c.add('loading');
+        setTimeout(function () {
+          if (!c.contains('live')) c.remove('loading');
+        }, 20000);
+      })(document.documentElement.classList);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/home.tsx"></script>
+  </body>
+</html>

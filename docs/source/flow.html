@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><title>Dastak: how a call flows</title><link rel="stylesheet" href="page.css">
+<style>
+header { display: flex; justify-content: space-between; align-items: end; gap: 60px; margin-bottom: 20px; } h1 { white-space: nowrap; font-size: 38px; } header p { max-width: 760px; font-size: 17.5px; }
+svg { display: block; width: 100%; } svg text { font: 420 16.5px Anek; fill: #161d3f; } svg .t { font-weight: 680; font-size: 19px; } svg .g { font-weight: 700; font-size: 22px; } svg .s { fill: #48527a; } svg .l { font-size: 16px; font-weight: 560; } svg .m { text-anchor: middle; }
+</style>
+<header><h1>How one call flows, and how the evening fits</h1><p>Every box is a step in <code>graph.py</code>. The graph stops at the two yellow boxes and waits, with its place saved in PostgreSQL. The model is used only in the two boxes marked “model”. Rules decide everything else.</p></header>
+<svg viewBox="0 0 1495 905">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#161d3f"/></marker></defs>
+<g fill="#eef2fb" stroke="#b9c5e0" stroke-width="1.5"><rect x="1" y="1" width="470" height="560" rx="10"/><rect x="497" y="1" width="500" height="560" rx="10"/><rect x="1023" y="1" width="471" height="560" rx="10"/></g>
+<text class="g" x="24" y="36">Calling agent</text><text class="g" x="520" y="36">Detail agent</text><text class="g" x="1046" y="36">Decision agent</text>
+<g stroke="#161d3f" stroke-width="1.7" fill="#fff"><rect x="24" y="62" width="190" height="92" rx="6"/><rect x="24" y="214" width="190" height="124" rx="6" fill="#ffd56b"/><rect x="24" y="420" width="422" height="116" rx="6"/><rect x="520" y="62" width="454" height="124" rx="6"/><rect x="520" y="256" width="200" height="124" rx="6"/><rect x="760" y="256" width="214" height="280" rx="6"/><rect x="1046" y="62" width="425" height="222" rx="6"/><rect x="1046" y="330" width="190" height="80" rx="6"/><rect x="1046" y="446" width="425" height="92" rx="6" fill="#ffd56b"/></g>
+<text class="t" x="40" y="90">Dial</text><text class="s" x="40" y="114">Checks do-not-call,</text><text class="s" x="40" y="136">then says hello</text>
+<text class="t" x="40" y="242">Listen</text><text class="s" x="40" y="266">Waits for the</text><text class="s" x="40" y="288">customer. Saves</text><text class="s" x="40" y="310">every reply first</text>
+<text class="t" x="40" y="448">Menu</text><text class="s" x="40" y="474">1 confirm, 2 cancel, 3 another time. Any other key</text><text class="s" x="40" y="496">or silence: say so and repeat the menu. After three</text><text class="s" x="40" y="518">misses, a person</text>
+<text class="t" x="536" y="90">Read reply <tspan font-weight="500" fill="#48527a">(model)</tspan></text><text class="s" x="536" y="114">Two rules look first: danger, and “stop calling me”.</text><text class="s" x="536" y="136">Then the model turns Hindi or English into JSON, and</text><text class="s" x="536" y="158">exact hours and days are checked by a rule</text>
+<text class="t" x="536" y="284">Answer <tspan font-weight="500" fill="#48527a">(model)</tspan></text><text class="s" x="536" y="308">Finds the FAQ entry.</text><text class="s" x="536" y="330">Not there: say so, tell</text><text class="s" x="536" y="352">a person, carry on</text>
+<text class="t" x="776" y="284">Ask details</text><text class="s" x="776" y="308">Problem, landmark,</text><text class="s" x="776" y="330">time. Asks only for</text><text class="s" x="776" y="352">what is missing.</text><text class="s" x="776" y="386">Unclear time: offers</text><text class="s" x="776" y="408">open ones that fit.</text><text class="s" x="776" y="430">Full: the nearest.</text><text class="s" x="776" y="464">A new time is always</text><text class="s" x="776" y="486">read back first</text>
+<text class="t" x="1062" y="90">Decide</text><text class="s" x="1062" y="114">Keeps, moves or cancels the visit, with a reason.</text><text class="s" x="1062" y="146">A freed slot is offered to the first person waiting</text><text class="s" x="1062" y="168">who fits, and they are rung next.</text><text class="s" x="1062" y="200">No answer twice, unclear, urgent, or “stop calling”:</text><text class="s" x="1062" y="222">the visit goes on hold for a person. The slot is kept.</text><text class="s" x="1062" y="254">If PostgreSQL says a slot is taken, it asks again.</text>
+<text class="t" x="1062" y="358">Hang up</text><text class="s" x="1062" y="382">Says goodbye</text>
+<text class="t" x="1062" y="474">Ask a person</text><text class="s" x="1062" y="498">Waits for our team: keep, move or release. Then the</text><text class="s" x="1062" y="520">graph carries on and the schedule changes</text>
+<g fill="none" stroke="#161d3f" stroke-width="1.9" marker-end="url(#a)">
+<path d="M119 154V212"/><path d="M119 338V418"/>
+<path d="M214 250H360V124H518"/>
+<path d="M285 420V310H216"/>
+<path d="M446 478H758"/>
+<path d="M620 186V254"/><path d="M720 318H758"/><path d="M867 186V254"/>
+<path d="M974 124H1044"/>
+<path d="M974 300H1010V230H1044"/>
+<path d="M446 516H484V548H1008V262H1044"/>
+<path d="M1141 284V328"/><path d="M1141 410V444"/><path d="M1236 370H1310" />
+<path d="M760 404H740V398H250V326H216"/>
+</g>
+<text class="l" x="131" y="190">hello</text><text class="l" x="131" y="396">a key, or nothing</text><text class="l" x="232" y="242">spoken words</text><text class="l" x="297" y="350">wrong key</text><text class="l" x="456" y="470">1 or 3</text><text class="l" x="632" y="228">asked something</text><text class="l" x="879" y="228">details</text><text class="l" x="984" y="110"></text><text class="l" x="520" y="418">next question</text><text class="l" x="1153" y="310">done</text><text class="l" x="1153" y="434">on hold</text><text class="l" x="1318" y="376">end of the call</text>
+<text class="l" x="545" y="541">2, no answer, or three misses</text>
+<text class="g" x="1" y="626">The evening, around it</text>
+<g stroke="#161d3f" stroke-width="1.7" fill="#fff"><rect x="1" y="652" width="330" height="110" rx="6"/><rect x="431" y="652" width="330" height="110" rx="6" fill="#eef2fb"/><rect x="1023" y="652" width="471" height="110" rx="6"/></g>
+<text class="t" x="18" y="680">Pick</text><text class="s" x="18" y="704">Offers from the waiting list, then</text><text class="s" x="18" y="726">tomorrow’s visits, then second tries.</text><text class="s" x="18" y="748">Never a do-not-call number</text>
+<text class="t" x="448" y="680">Call</text><text class="s" x="448" y="704">The whole graph above. It can free</text><text class="s" x="448" y="726">a slot, and that puts someone new</text><text class="s" x="448" y="748">in front of Pick</text>
+<text class="t" x="1040" y="680">Report</text><text class="s" x="1040" y="704">Tomorrow’s schedule by technician, a reason for each</text><text class="s" x="1040" y="726">visit, and a standby for each slot that is on hold</text>
+<g fill="none" stroke="#161d3f" stroke-width="1.9" marker-end="url(#a)"><path d="M331 690H429"/><path d="M431 734H333"/><path d="M166 762V800H1258V764"/></g><text class="l" x="640" y="792">nobody left to ring</text>
+<text x="1" y="850"><tspan font-weight="660">PostgreSQL</tspan> holds what must be true: customers, visits, technicians, waiting list, every reply, the schedule, and each call’s place in the graph.</text>
+<text x="1" y="876"><tspan font-weight="660">MongoDB</tspan> holds what was said and why: transcripts, the JSON from each reply, and every decision with its reason.</text>
+</svg>

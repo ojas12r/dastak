@@ -1,0 +1,42 @@
+[
+  {
+    "case": 1, "customer": "Meera Joshi", "behaviour": "Presses 7",
+    "script": { "menu": ["7", "1"], "problem": ["It fills with water but the drum doesn't spin."], "landmark": ["Opposite the Sector 12 metro station."], "time": ["Yes, that's fine."] },
+    "rule": "Save the key, say it isn't a choice, repeat the menu. Three misses in a row go to a person."
+  },
+  {
+    "case": 2, "customer": "Rakesh Gupta", "behaviour": "Does not answer",
+    "script": { "answers": false },
+    "rule": "Ring twice. Then hold the slot, name a standby from the waiting list, and let a person decide."
+  },
+  {
+    "case": 3, "customer": "Ananya Iyer", "behaviour": "Presses 1, then says “Actually, I will not be home”",
+    "script": { "menu": ["1"], "problem": ["Actually, I will not be home", "The freezer works but the lower part isn't cold at all."], "time": ["Day after tomorrow, 11 to 1 would work.", "Yes, book it."], "landmark": ["Next to Green Park post office."] },
+    "rule": "What they say last beats the key. Take the confirmation back, find a new time, then offer the freed slot to someone waiting."
+  },
+  {
+    "case": 4, "customer": "Harpreet Singh", "behaviour": "Says “Come sometime after lunch, maybe”",
+    "script": { "menu": ["1"], "problem": ["It runs but the food stays cold."], "landmark": ["Behind the Shiv Mandir, blue gate."], "time": ["Come sometime after lunch, maybe", "Yes, okay."] },
+    "rule": "Never guess. Offer the times after lunch that are really open. If it's still unclear, a person takes over."
+  },
+  {
+    "case": 5, "customer": "Farhan Ali", "behaviour": "Asks for a slot that is already full",
+    "script": { "menu": ["3"], "time": ["सुबह ग्यारह से एक के बीच आ जाइए।", "ठीक है, दो से चार बजे आ जाइए।"], "problem": ["मशीन से पानी लीक हो रहा है।"], "landmark": ["जामा मस्जिद के पीछे वाली गली।"] },
+    "rule": "Say it's full, offer the nearest open times, and keep the old slot until the new one is booked."
+  },
+  {
+    "case": 6, "customer": "Lakshmi Nair", "behaviour": "Reports a burning smell from the appliance",
+    "script": { "menu": ["1"], "problem": ["There's a burning smell coming from it when I switch it on."] },
+    "rule": "A fixed rule catches it before the model runs. Give the safety line, hold the slot, pass it on as urgent."
+  },
+  {
+    "case": 7, "customer": "Vikram Mehta", "behaviour": "Asks “How much will the repair cost?”, which the agent does not know",
+    "script": { "menu": ["1"], "problem": ["It shakes a lot when it spins. How much will the repair cost?"], "landmark": ["Near City Hospital, gate number 2."], "time": ["Yes, 11 to 1 is good."] },
+    "rule": "Say that the answer isn't there, don't quote a price, pass the question to a person. The visit still goes ahead."
+  },
+  {
+    "case": 8, "customer": "Pooja Bansal", "behaviour": "Says “Do not call me again”",
+    "script": { "menu": ["Do not call me again"] },
+    "rule": "Stop at once, never ring this number again, and let a person settle the visit, because they didn't cancel it."
+  }
+]

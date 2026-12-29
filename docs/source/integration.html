@@ -1,0 +1,70 @@
+<!doctype html><meta charset="utf-8"><title>Dastak: integration design</title><link rel="stylesheet" href="page.css">
+<style>
+header { display: flex; justify-content: space-between; align-items: end; gap: 60px; margin-bottom: 16px; }
+h1 { font-size: 38px; white-space: nowrap; } header p { max-width: 700px; font-size: 17.5px; }
+svg { display: block; width: 100%; height: 398px; margin-bottom: 14px; }
+svg text { font: 420 16px Anek; fill: #161d3f; } svg .t { font-weight: 680; font-size: 20px; } svg .c { font: 500 14px 'DejaVu Sans Mono', monospace; letter-spacing: -.02em; } svg .n { font-weight: 700; font-size: 15px; fill: #fff; text-anchor: middle; } svg .s { fill: #505a80; }
+.cols { font-size: 17px; display: grid; grid-template-columns: 1fr .92fr 1.22fr; gap: 38px; }
+.cols td:first-child { white-space: nowrap; } .fail td:first-child { white-space: normal; width: 36%; font-weight: 600; }
+.cols pre { margin-top: 10px; padding: 10px 12px; border-radius: 6px; background: #e6ecf8; font: 500 13.5px/1.35 "DejaVu Sans Mono", monospace; letter-spacing: -.02em; }
+</style>
+<header><h1>Plugging Dastak into a booking platform</h1>
+<p><b>The booking platform stays in charge of bookings.</b> Dastak owns the conversation. It reads tomorrow’s visits, makes the calls, and asks the platform to change a booking. If the two ever disagree, the platform wins.</p></header>
+<svg viewBox="0 0 1495 398">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#161d3f"/></marker></defs>
+<g fill="none" stroke="#161d3f" stroke-width="1.8">
+<rect x="1" y="46" width="262" height="306" rx="8" fill="#e6ecf8"/>
+<rect x="560" y="8" width="420" height="382" rx="8" fill="#fff3d1"/>
+<rect x="1232" y="8" width="262" height="112" rx="8" fill="#e6ecf8"/><rect x="1232" y="138" width="262" height="96" rx="8" fill="#e6ecf8"/><rect x="1232" y="250" width="262" height="140" rx="8" fill="#e6ecf8"/>
+<g fill="#fff" stroke-width="1.4"><rect x="582" y="52" width="180" height="76" rx="5"/><rect x="782" y="52" width="176" height="76" rx="5"/><rect x="582" y="150" width="376" height="86" rx="5"/><rect x="582" y="258" width="180" height="114" rx="5"/><rect x="782" y="258" width="176" height="114" rx="5"/></g>
+<g marker-end="url(#a)"><path d="M560 92H265"/><path d="M263 168H558"/><path d="M560 244H265"/><path d="M560 320H265"/><path d="M980 44H1230"/><path d="M1232 96H982"/><path d="M980 185H1230"/><path d="M980 290H1230"/><path d="M1232 352H982"/></g>
+</g>
+<g fill="#161d3f"><circle cx="290" cy="74" r="12"/><circle cx="290" cy="150" r="12"/><circle cx="290" cy="226" r="12"/><circle cx="290" cy="302" r="12"/><circle cx="1007" cy="26" r="12"/><circle cx="1007" cy="78" r="12"/><circle cx="1007" cy="167" r="12"/><circle cx="1007" cy="272" r="12"/><circle cx="1007" cy="334" r="12"/></g>
+<g class="nums"><text class="n" x="290" y="79">1</text><text class="n" x="290" y="155">2</text><text class="n" x="290" y="231">6</text><text class="n" x="290" y="307">7</text><text class="n" x="1007" y="31">3</text><text class="n" x="1007" y="83">4</text><text class="n" x="1007" y="172">5</text><text class="n" x="1007" y="277">8</text><text class="n" x="1007" y="339">9</text></g>
+<text class="t" x="22" y="80">Booking platform</text><text x="22" y="106" class="s">Already there</text><text x="22" y="146">Customers, visits,</text><text x="22" y="168">technicians, calendar</text><text x="22" y="212">Needs to add:</text><text x="22" y="236">an API key for Dastak,</text><text x="22" y="258">a version on each booking,</text><text x="22" y="280">a webhook address</text>
+<text class="t" x="582" y="38">Dastak</text>
+<text x="596" y="78"><tspan font-weight="660">Webhook door</tspan></text><text x="596" y="99" class="s">checks the signature,</text><text x="596" y="118" class="s">drops repeats</text>
+<text x="796" y="78"><tspan font-weight="660">Evening worker</tspan></text><text x="796" y="99" class="s">5 to 8 pm, a few</text><text x="796" y="118" class="s">calls at a time</text>
+<text x="596" y="177"><tspan font-weight="660">Call graph (LangGraph)</tspan></text><text x="596" y="200" class="s">calling agent, detail agent, decision agent.</text><text x="596" y="221" class="s">Each webhook wakes the paused call.</text>
+<text x="596" y="284"><tspan font-weight="660">PostgreSQL</tspan></text><text x="596" y="306" class="s">bookings, slots,</text><text x="596" y="326" class="s">replies, checkpoints,</text><text x="596" y="346" class="s">inbox and outbox</text>
+<text x="796" y="284"><tspan font-weight="660">MongoDB</tspan></text><text x="796" y="306" class="s">transcripts, JSON,</text><text x="796" y="326" class="s">reasons</text>
+<text class="t" x="1252" y="38">Phone provider</text><text x="1252" y="63" class="s">Exotel or Twilio: rings,</text><text x="1252" y="84" class="s">plays speech, hears keys</text><text x="1252" y="105" class="s">and words</text>
+<text class="t" x="1252" y="174">Model provider</text><text x="1252" y="200" class="s">reads replies, picks</text><text x="1252" y="220" class="s">FAQ entries</text>
+<text class="t" x="1252" y="284">The team’s desk</text><text x="1252" y="310" class="s">handoffs, urgent first,</text><text x="1252" y="331" class="s">with the transcript and</text><text x="1252" y="352" class="s">a one-line reason</text>
+<text x="310" y="80">Fetch tomorrow’s visits, 5 pm</text><text x="310" y="156">A booking changed (webhook)</text><text x="310" y="232">Move, confirm or cancel a visit</text><text x="310" y="308">What happened (webhook)</text>
+<text x="1027" y="32">Place a call</text><text x="1027" y="84">Key, speech or no answer</text><text x="1027" y="173">The words, never the number</text><text x="1027" y="278">New case</text><text x="1027" y="340">Keep, move or release</text>
+</svg>
+<div class="cols">
+<section><h2>APIs and webhooks</h2><table>
+<tr><td>1</td><td><code>GET /v1/visits?date=</code> on the platform</td></tr>
+<tr><td>2</td><td><code>POST /hooks/bookings</code> on Dastak: created, moved, cancelled</td></tr>
+<tr><td>3</td><td><code>POST /calls</code> on the phone provider</td></tr>
+<tr><td>4</td><td><code>POST /hooks/voice/{call_id}</code> on Dastak: key, speech, or no answer. The answer holds the next line to say</td></tr>
+<tr><td>6</td><td><code>PATCH /v1/visits/{id}</code> with <code>Idempotency-Key</code> and <code>If-Match: version</code></td></tr>
+<tr><td>7</td><td>Events: <code>visit.confirmed</code>, <code>visit.moved</code>, <code>visit.cancelled</code>, <code>visit.on_hold</code>, <code>slot.offered</code>, <code>customer.do_not_call</code></td></tr>
+<tr><td>9</td><td><code>POST /calls/{id}/settle</code> on Dastak, with who decided</td></tr>
+</table><pre>{ "id": "evt_7f3a", "type": "visit.moved",
+  "visit": "V-1043", "version": 8,
+  "from": "2027-01-04 11:00", "to": "2027-01-04 16:00",
+  "reason": "Said “after lunch, maybe”, so was
+             offered exact times." }</pre></section>
+<section><h2>Database tables</h2><table>
+<tr><td><code>customers</code></td><td>+ <code>external_id</code>. The do-not-call mark is sent back to the platform</td></tr>
+<tr><td><code>visits</code></td><td>+ <code>external_id</code>, <code>version</code></td></tr>
+<tr><td><code>schedule</code></td><td><code>UNIQUE (technician, day, slot)</code></td></tr>
+<tr><td><code>waiting_list</code></td><td>Copied, or kept only here</td></tr>
+<tr><td><code>calls</code>, <code>call_responses</code></td><td>Dastak only</td></tr>
+<tr><td><code>inbox</code></td><td>New: <code>event_id</code> is the primary key, so a repeat does nothing</td></tr>
+<tr><td><code>outbox</code></td><td>New: each change to send, saved in the same transaction as the booking</td></tr>
+</table><p style="margin-top:8px">Every webhook is signed (HMAC, with a time limit). Names and numbers stay out of traces.</p></section>
+<section class="fail"><h2>When something fails</h2><table>
+<tr><td>The same webhook comes twice</td><td><code>inbox</code> already has its id: answer 200, do nothing</td></tr>
+<tr><td>The platform is down</td><td>The change waits in <code>outbox</code>. Retry after 1, 5 and 30 minutes, then tell a person</td></tr>
+<tr><td>The booking changed during the call</td><td>The version doesn’t match (412): read it again, offer a new time</td></tr>
+<tr><td>Two calls want one slot</td><td>PostgreSQL refuses the second, and that customer hears other times</td></tr>
+<tr><td>The line drops, or a server restarts</td><td>The checkpoint keeps the call’s place. Ring back once</td></tr>
+<tr><td>The model is slow or down</td><td>Two tries. Keys and the danger rule still work, the rest goes to a person</td></tr>
+<tr><td>PostgreSQL is down</td><td>Make no calls: nothing can be promised</td></tr>
+<tr><td>MongoDB is down</td><td>Calls go on. The logs wait in <code>outbox</code></td></tr>
+</table></section>
+</div>

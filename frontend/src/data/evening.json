@@ -1,0 +1,5976 @@
+{
+ "model": "ollama:gemma4-e2b",
+ "recorded": "2026-12-30",
+ "before": {
+  "tomorrow": "2026-12-31",
+  "technicians": [
+   {
+    "id": 1,
+    "name": "Imran Khan",
+    "skills": [
+     "geyser",
+     "water_purifier",
+     "washing_machine"
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Sunita Rao",
+    "skills": [
+     "fridge",
+     "microwave"
+    ]
+   },
+   {
+    "id": 3,
+    "name": "Deepak Verma",
+    "skills": [
+     "washing_machine",
+     "geyser",
+     "water_purifier"
+    ]
+   }
+  ],
+  "visits": [
+   {
+    "id": 1,
+    "name": "Meera Joshi",
+    "language": "en",
+    "appliance": "washing_machine",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "09-11",
+    "technician_id": 3,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 2,
+    "name": "Rakesh Gupta",
+    "language": "hi",
+    "appliance": "geyser",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "11-13",
+    "technician_id": 1,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 3,
+    "name": "Ananya Iyer",
+    "language": "en",
+    "appliance": "fridge",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "09-11",
+    "technician_id": 2,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 4,
+    "name": "Harpreet Singh",
+    "language": "en",
+    "appliance": "microwave",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "11-13",
+    "technician_id": 2,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 5,
+    "name": "Farhan Ali",
+    "language": "hi",
+    "appliance": "washing_machine",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "16-18",
+    "technician_id": 1,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 6,
+    "name": "Lakshmi Nair",
+    "language": "en",
+    "appliance": "microwave",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "14-16",
+    "technician_id": 2,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 7,
+    "name": "Vikram Mehta",
+    "language": "en",
+    "appliance": "washing_machine",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "11-13",
+    "technician_id": 3,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 8,
+    "name": "Pooja Bansal",
+    "language": "en",
+    "appliance": "geyser",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "16-18",
+    "technician_id": 3,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 9,
+    "name": "Suresh Yadav",
+    "language": "hi",
+    "appliance": "geyser",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "09-11",
+    "technician_id": 1,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   },
+   {
+    "id": 10,
+    "name": "Neha Kapoor",
+    "language": "en",
+    "appliance": "water_purifier",
+    "problem": null,
+    "landmark": null,
+    "status": "booked",
+    "slot": "14-16",
+    "technician_id": 1,
+    "reason": "Booked before the calls",
+    "day": "2026-12-31",
+    "do_not_call": false,
+    "standby": null
+   }
+  ],
+  "waiting": [
+   {
+    "id": 1,
+    "name": "Kavita Sharma",
+    "appliance": "fridge",
+    "slots": [
+     "09-11",
+     "11-13",
+     "14-16",
+     "16-18"
+    ],
+    "visit_id": null
+   },
+   {
+    "id": 2,
+    "name": "Arun Pillai",
+    "appliance": "washing_machine",
+    "slots": [
+     "11-13",
+     "16-18"
+    ],
+    "visit_id": null
+   },
+   {
+    "id": 3,
+    "name": "Salma Sheikh",
+    "appliance": "washing_machine",
+    "slots": [
+     "14-16",
+     "16-18"
+    ],
+    "visit_id": null
+   },
+   {
+    "id": 4,
+    "name": "Joseph D'Souza",
+    "appliance": "geyser",
+    "slots": [
+     "11-13",
+     "14-16"
+    ],
+    "visit_id": null
+   }
+  ],
+  "cases": [],
+  "next": 1
+ },
+ "calls": [
+  {
+   "visit_id": 1,
+   "name": "Meera Joshi",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Meera. This is an automated call from Dastak Repairs about your washing machine visit tomorrow, 9 to 11. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "7"
+    },
+    {
+     "who": "agent",
+     "text": "Sorry, 7 isn’t one of the choices. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared. What is wrong with your washing machine?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "It fills with water but the drum doesn't spin."
+    },
+    {
+     "who": "agent",
+     "text": "What should the technician look for near your house?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Opposite the Sector 12 metro station."
+    },
+    {
+     "who": "agent",
+     "text": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Yes, that's fine."
+    },
+    {
+     "who": "agent",
+     "text": "You’re set. Deepak will come tomorrow, 9 to 11. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "2c3328ebc5bd",
+     "turn": 6,
+     "said": "It fills with water but the drum doesn't spin.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "2c3328ebc5bd",
+     "turn": 8,
+     "said": "Opposite the Sector 12 metro station.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": "Opposite the Sector 12 metro station",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "2c3328ebc5bd",
+     "turn": 10,
+     "said": "Yes, that's fine.",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 2
+   }
+  },
+  {
+   "visit_id": 2,
+   "name": "Rakesh Gupta",
+   "turns": [
+    {
+     "who": "customer",
+     "kind": "no_answer",
+     "text": ""
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 3
+   }
+  },
+  {
+   "visit_id": 3,
+   "name": "Ananya Iyer",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Ananya. This is an automated call from Dastak Repairs about your fridge visit tomorrow, 9 to 11. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared. What is wrong with your fridge?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Actually, I will not be home."
+    },
+    {
+     "who": "agent",
+     "text": "No problem, I won’t send anyone while you’re out. Which day and time would suit you? You can also say cancel."
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Day after tomorrow, 11 to 1 would work."
+    },
+    {
+     "who": "agent",
+     "text": "I can do the day after tomorrow, 11 to 1. Shall I book it?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Yes, book it."
+    },
+    {
+     "who": "agent",
+     "text": "What is wrong with your fridge?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "The freezer works but the lower part isn't cold at all."
+    },
+    {
+     "who": "agent",
+     "text": "What should the technician look for near your house?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Next to Green Park post office."
+    },
+    {
+     "who": "agent",
+     "text": "You’re set. Sunita will come the day after tomorrow, 11 to 1. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "11f77e744cfd",
+     "turn": 4,
+     "said": "Actually, I will not be home.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": "change",
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "11f77e744cfd",
+     "turn": 6,
+     "said": "Day after tomorrow, 11 to 1 would work.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "day": "day_after_tomorrow",
+      "slots": [
+       "11-13"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "11f77e744cfd",
+     "turn": 8,
+     "said": "Yes, book it.",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "11f77e744cfd",
+     "turn": 10,
+     "said": "The freezer works but the lower part isn't cold at all.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "11f77e744cfd",
+     "turn": 12,
+     "said": "Next to Green Park post office.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": "Next to Green Park post office",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "status": "offered",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "First in line for a fridge repair who can do tomorrow, 9 to 11 with Sunita.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 11
+   }
+  },
+  {
+   "visit_id": 11,
+   "name": "Kavita Sharma",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "नमस्ते कविता जी। यह दस्तक रिपेयर्स की ऑटोमैटिक कॉल है। फ़्रिज रिपेयर के लिए आप हमारी वेटिंग लिस्ट में हैं, और कल 9 से 11 बजे का समय खाली हुआ है। यह समय लेने के लिए 1 दबाएँ, मना करने के लिए 2, और किसी और समय के लिए 3 दबाएँ।"
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "धन्यवाद, मैंने नोट कर लिया है। बस कुछ छोटे सवाल, ताकि टेक्नीशियन तैयारी से आए। फ़्रिज में क्या दिक्कत आ रही है?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "fridge ka darwaza theek se band nahi hota"
+    },
+    {
+     "who": "agent",
+     "text": "आपके घर के पास कौन सी जगह है जिसे टेक्नीशियन पहचान सके?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Kendriya Vidyalaya ke saamne"
+    },
+    {
+     "who": "agent",
+     "text": "आपका समय कल 9 से 11 बजे है। क्या यह ठीक है, या कोई और समय बेहतर रहेगा?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "haan theek hai"
+    },
+    {
+     "who": "agent",
+     "text": "कल 9 से 11 बजे की विज़िट पक्की है, सुनीता जी के साथ। नमस्ते।"
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "834b47b66b64",
+     "turn": 4,
+     "said": "fridge ka darwaza theek se band nahi hota",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "834b47b66b64",
+     "turn": 6,
+     "said": "Kendriya Vidyalaya ke saamne",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": "In front of Kendriya Vidyalaya",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "834b47b66b64",
+     "turn": 8,
+     "said": "haan theek hai",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "fridge",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 4
+   }
+  },
+  {
+   "visit_id": 4,
+   "name": "Harpreet Singh",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Harpreet. This is an automated call from Dastak Repairs about your microwave visit tomorrow, 11 to 1. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared. What is wrong with your microwave?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "It runs but the food stays cold."
+    },
+    {
+     "who": "agent",
+     "text": "What should the technician look for near your house?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Behind the Shiv Mandir, blue gate."
+    },
+    {
+     "who": "agent",
+     "text": "You are booked for tomorrow, 11 to 1. Does that suit you, or is another time better?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Come sometime after lunch, maybe."
+    },
+    {
+     "who": "agent",
+     "text": "I can do tomorrow, 4 to 6. Shall I book it?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Yes, okay."
+    },
+    {
+     "who": "agent",
+     "text": "You’re set. Sunita will come tomorrow, 4 to 6. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "5de0c22a9393",
+     "turn": 4,
+     "said": "It runs but the food stays cold.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "5de0c22a9393",
+     "turn": 6,
+     "said": "Behind the Shiv Mandir, blue gate.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "5de0c22a9393",
+     "turn": 8,
+     "said": "Come sometime after lunch, maybe.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": "change",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "sure": false,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "5de0c22a9393",
+     "turn": 10,
+     "said": "Yes, okay.",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 5
+   }
+  },
+  {
+   "visit_id": 5,
+   "name": "Farhan Ali",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "नमस्ते फ़रहान जी। यह दस्तक रिपेयर्स की ऑटोमैटिक कॉल है, कल 4 से 6 बजे की आपकी वॉशिंग मशीन विज़िट के बारे में। कल की विज़िट पक्की करने के लिए 1 दबाएँ, रद्द करने के लिए 2, और समय बदलने के लिए 3 दबाएँ।"
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "3"
+    },
+    {
+     "who": "agent",
+     "text": "ज़रूर, कोई और समय देखते हैं। आपको कौन सा दिन और समय ठीक रहेगा? चाहें तो रद्द भी बोल सकते हैं।"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "सुबह ग्यारह से एक के बीच आ जाइए।"
+    },
+    {
+     "who": "agent",
+     "text": "माफ़ कीजिए, कल 11 से 1 बजे का समय भर चुका है। कल 2 से 4 बजे या परसों 11 से 1 बजे का समय मिल सकता है। कौन सा ठीक है?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "ठीक है, दो से चार बजे आ जाइए।"
+    },
+    {
+     "who": "agent",
+     "text": "वॉशिंग मशीन में क्या दिक्कत आ रही है?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "मशीन से पानी लीक हो रहा है।"
+    },
+    {
+     "who": "agent",
+     "text": "आपके घर के पास कौन सी जगह है जिसे टेक्नीशियन पहचान सके?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "जामा मस्जिद के पीछे वाली गली।"
+    },
+    {
+     "who": "agent",
+     "text": "कल 2 से 4 बजे की विज़िट पक्की है, दीपक जी के साथ। नमस्ते।"
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "412dfe636e15",
+     "turn": 4,
+     "said": "सुबह ग्यारह से एक के बीच आ जाइए।",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": "change",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "11-13"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "412dfe636e15",
+     "turn": 6,
+     "said": "ठीक है, दो से चार बजे आ जाइए।",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "14-16"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "412dfe636e15",
+     "turn": 8,
+     "said": "मशीन से पानी लीक हो रहा है।",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "412dfe636e15",
+     "turn": 10,
+     "said": "जामा मस्जिद के पीछे वाली गली।",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": "Behind Jama Masjid lane",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "offered",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "First in line for a washing machine repair who can do tomorrow, 4 to 6 with Imran.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13",
+       "16-18"
+      ],
+      "visit_id": 12
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 12
+   }
+  },
+  {
+   "visit_id": 12,
+   "name": "Arun Pillai",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Arun. This is an automated call from Dastak Repairs. You are on our waiting list for a washing machine repair, and a visit has opened up tomorrow, 4 to 6. Press 1 to take it, 2 to say no, 3 for another time."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "2"
+    },
+    {
+     "who": "agent",
+     "text": "No problem. You stay on the waiting list. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "offered",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "First in line for a washing machine repair who can do tomorrow, 4 to 6 with Imran.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 13
+   }
+  },
+  {
+   "visit_id": 13,
+   "name": "Salma Sheikh",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "नमस्ते सलमा जी। यह दस्तक रिपेयर्स की ऑटोमैटिक कॉल है। वॉशिंग मशीन रिपेयर के लिए आप हमारी वेटिंग लिस्ट में हैं, और कल 4 से 6 बजे का समय खाली हुआ है। यह समय लेने के लिए 1 दबाएँ, मना करने के लिए 2, और किसी और समय के लिए 3 दबाएँ।"
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "धन्यवाद, मैंने नोट कर लिया है। बस कुछ छोटे सवाल, ताकि टेक्नीशियन तैयारी से आए। वॉशिंग मशीन में क्या दिक्कत आ रही है?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "कपड़े धोने के बाद भी गंदे रहते हैं, साबुन नहीं निकलता।"
+    },
+    {
+     "who": "agent",
+     "text": "आपके घर के पास कौन सी जगह है जिसे टेक्नीशियन पहचान सके?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "सब्ज़ी मंडी के पास, पीला मकान।"
+    },
+    {
+     "who": "agent",
+     "text": "आपका समय कल 4 से 6 बजे है। क्या यह ठीक है, या कोई और समय बेहतर रहेगा?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "जी, चार से छह ठीक रहेगा।"
+    },
+    {
+     "who": "agent",
+     "text": "कल 4 से 6 बजे की विज़िट पक्की है, इमरान जी के साथ। नमस्ते।"
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "489637b3a1e7",
+     "turn": 4,
+     "said": "कपड़े धोने के बाद भी गंदे रहते हैं, साबुन नहीं निकलता।",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "489637b3a1e7",
+     "turn": 6,
+     "said": "सब्ज़ी मंडी के पास, पीला मकान।",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": "Near vegetable market, yellow house",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "489637b3a1e7",
+     "turn": 8,
+     "said": "जी, चार से छह ठीक रहेगा।",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "16-18"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [],
+    "next": 6
+   }
+  },
+  {
+   "visit_id": 6,
+   "name": "Lakshmi Nair",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Lakshmi. This is an automated call from Dastak Repairs about your microwave visit tomorrow, 2 to 4. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared. What is wrong with your microwave?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "There's a burning smell coming from it when I switch it on."
+    },
+    {
+     "who": "agent",
+     "text": "Please switch it off at the wall now, if you can do that safely, and don’t use it again. If you see smoke or fire, go outside and call 112. This is marked urgent, and someone from our team will call you."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "decide",
+     "hang_up",
+     "ask_a_person"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "7244b0685c7c",
+     "turn": 4,
+     "said": "There's a burning smell coming from it when I switch it on.",
+     "read_by": "rule",
+     "json": {
+      "danger": true
+     }
+    }
+   ],
+   "waiting_for": "person",
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     }
+    ],
+    "next": 7
+   }
+  },
+  {
+   "visit_id": 7,
+   "name": "Vikram Mehta",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Vikram. This is an automated call from Dastak Repairs about your washing machine visit tomorrow, 11 to 1. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared. What is wrong with your washing machine?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "It shakes a lot when it spins. How much will the repair cost?"
+    },
+    {
+     "who": "agent",
+     "text": "I don’t have the answer to that, and I won’t guess. Someone from our team will call you about it. What should the technician look for near your house?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Near City Hospital, gate number 2."
+    },
+    {
+     "who": "agent",
+     "text": "You are booked for tomorrow, 11 to 1. Does that suit you, or is another time better?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Yes, 11 to 1 is good."
+    },
+    {
+     "who": "agent",
+     "text": "You’re set. Deepak will come tomorrow, 11 to 1. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "answer",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "719f7cb7ab56",
+     "turn": 4,
+     "said": "It shakes a lot when it spins. How much will the repair cost?",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": "How much will the repair cost?",
+      "danger": false
+     }
+    },
+    {
+     "call_id": "719f7cb7ab56",
+     "turn": 6,
+     "said": "Near City Hospital, gate number 2.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": null,
+      "problem": null,
+      "landmark": "Near City Hospital, gate number 2",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "719f7cb7ab56",
+     "turn": 8,
+     "said": "Yes, 11 to 1 is good.",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "11-13"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": "Near City Hospital, gate number 2",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 11 to 1.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     },
+     {
+      "id": "6b33fe17763ab14052e7b9fc",
+      "question": "How much will the repair cost?",
+      "call_id": "719f7cb7ab56",
+      "visit_id": 7,
+      "customer": "Vikram Mehta",
+      "reason": "Asked “How much will the repair cost?”. The FAQ and price list don’t answer that, so a person calls back.",
+      "urgent": false,
+      "settled": false
+     }
+    ],
+    "next": 8
+   }
+  },
+  {
+   "visit_id": 8,
+   "name": "Pooja Bansal",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Pooja. This is an automated call from Dastak Repairs about your geyser visit tomorrow, 4 to 6. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Do not call me again."
+    },
+    {
+     "who": "agent",
+     "text": "Understood. We won’t call you again. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "decide",
+     "hang_up",
+     "ask_a_person"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "18f605494c06",
+     "turn": 2,
+     "said": "Do not call me again.",
+     "read_by": "rule",
+     "json": {
+      "wants": "stop_calls"
+     }
+    }
+   ],
+   "waiting_for": "person",
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": "Near City Hospital, gate number 2",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 11 to 1.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "day": "2026-12-31",
+      "do_not_call": true,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     },
+     {
+      "id": "6b33fe17763ab14052e7b9fc",
+      "question": "How much will the repair cost?",
+      "call_id": "719f7cb7ab56",
+      "visit_id": 7,
+      "customer": "Vikram Mehta",
+      "reason": "Asked “How much will the repair cost?”. The FAQ and price list don’t answer that, so a person calls back.",
+      "urgent": false,
+      "settled": false
+     },
+     {
+      "id": "6b33fe24763ab14052e7b9fe",
+      "question": null,
+      "call_id": "18f605494c06",
+      "visit_id": 8,
+      "customer": "Pooja Bansal",
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "urgent": false,
+      "settled": false
+     }
+    ],
+    "next": 9
+   }
+  },
+  {
+   "visit_id": 9,
+   "name": "Suresh Yadav",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "नमस्ते सुरेश जी। यह दस्तक रिपेयर्स की ऑटोमैटिक कॉल है, कल 9 से 11 बजे की आपकी गीज़र विज़िट के बारे में। कल की विज़िट पक्की करने के लिए 1 दबाएँ, रद्द करने के लिए 2, और समय बदलने के लिए 3 दबाएँ।"
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "धन्यवाद, मैंने नोट कर लिया है। बस कुछ छोटे सवाल, ताकि टेक्नीशियन तैयारी से आए। गीज़र में क्या दिक्कत आ रही है?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "गीज़र चालू होता है लेकिन पानी गरम नहीं होता।"
+    },
+    {
+     "who": "agent",
+     "text": "आपके घर के पास कौन सी जगह है जिसे टेक्नीशियन पहचान सके?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "हनुमान मंदिर के पास, राशन की दुकान के ऊपर।"
+    },
+    {
+     "who": "agent",
+     "text": "आपका समय कल 9 से 11 बजे है। क्या यह ठीक है, या कोई और समय बेहतर रहेगा?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "हाँ, नौ से ग्यारह ठीक है।"
+    },
+    {
+     "who": "agent",
+     "text": "कल 9 से 11 बजे की विज़िट पक्की है, इमरान जी के साथ। नमस्ते।"
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "b734ba4b30be",
+     "turn": 4,
+     "said": "गीज़र चालू होता है लेकिन पानी गरम नहीं होता।",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "geyser",
+      "problem": "Water is not heating",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "b734ba4b30be",
+     "turn": 6,
+     "said": "हनुमान मंदिर के पास, राशन की दुकान के ऊपर।",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": "Near Hanuman temple, above the grocery shop",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "b734ba4b30be",
+     "turn": 8,
+     "said": "हाँ, नौ से ग्यारह ठीक है।",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "09-11"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": "Near City Hospital, gate number 2",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 11 to 1.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "day": "2026-12-31",
+      "do_not_call": true,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": "Water is not heating",
+      "landmark": "Near Hanuman temple, above the grocery shop",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": null
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     },
+     {
+      "id": "6b33fe17763ab14052e7b9fc",
+      "question": "How much will the repair cost?",
+      "call_id": "719f7cb7ab56",
+      "visit_id": 7,
+      "customer": "Vikram Mehta",
+      "reason": "Asked “How much will the repair cost?”. The FAQ and price list don’t answer that, so a person calls back.",
+      "urgent": false,
+      "settled": false
+     },
+     {
+      "id": "6b33fe24763ab14052e7b9fe",
+      "question": null,
+      "call_id": "18f605494c06",
+      "visit_id": 8,
+      "customer": "Pooja Bansal",
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "urgent": false,
+      "settled": false
+     }
+    ],
+    "next": 10
+   }
+  },
+  {
+   "visit_id": 10,
+   "name": "Neha Kapoor",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Neha. This is an automated call from Dastak Repairs about your water purifier visit tomorrow, 2 to 4. Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "2"
+    },
+    {
+     "who": "agent",
+     "text": "Your visit is cancelled, and there is nothing to pay. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": "Near City Hospital, gate number 2",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 11 to 1.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "day": "2026-12-31",
+      "do_not_call": true,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": "Water is not heating",
+      "landmark": "Near Hanuman temple, above the grocery shop",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 14,
+      "name": "Joseph D'Souza",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "offered",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "First in line for a geyser repair who can do tomorrow, 2 to 4 with Imran.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": 14
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     },
+     {
+      "id": "6b33fe17763ab14052e7b9fc",
+      "question": "How much will the repair cost?",
+      "call_id": "719f7cb7ab56",
+      "visit_id": 7,
+      "customer": "Vikram Mehta",
+      "reason": "Asked “How much will the repair cost?”. The FAQ and price list don’t answer that, so a person calls back.",
+      "urgent": false,
+      "settled": false
+     },
+     {
+      "id": "6b33fe24763ab14052e7b9fe",
+      "question": null,
+      "call_id": "18f605494c06",
+      "visit_id": 8,
+      "customer": "Pooja Bansal",
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "urgent": false,
+      "settled": false
+     }
+    ],
+    "next": 14
+   }
+  },
+  {
+   "visit_id": 14,
+   "name": "Joseph D'Souza",
+   "turns": [
+    {
+     "who": "agent",
+     "text": "Hello Joseph. This is an automated call from Dastak Repairs. You are on our waiting list for a geyser repair, and a visit has opened up tomorrow, 2 to 4. Press 1 to take it, 2 to say no, 3 for another time."
+    },
+    {
+     "who": "customer",
+     "kind": "key",
+     "text": "1"
+    },
+    {
+     "who": "agent",
+     "text": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared. What is wrong with your geyser?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Water is leaking from the bottom of the geyser."
+    },
+    {
+     "who": "agent",
+     "text": "What should the technician look for near your house?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Beside St. Mary's Church."
+    },
+    {
+     "who": "agent",
+     "text": "You are booked for tomorrow, 2 to 4. Does that suit you, or is another time better?"
+    },
+    {
+     "who": "customer",
+     "kind": "speech",
+     "text": "Yes please."
+    },
+    {
+     "who": "agent",
+     "text": "You’re set. Imran will come tomorrow, 2 to 4. Goodbye."
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "listen"
+    ],
+    [
+     "listen",
+     "read_reply",
+     "detail",
+     "decide",
+     "hang_up"
+    ]
+   ],
+   "readings": [
+    {
+     "call_id": "4da772992631",
+     "turn": 4,
+     "said": "Water is leaking from the bottom of the geyser.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "geyser",
+      "problem": "Water is leaking from the bottom of the geyser.",
+      "landmark": null,
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "4da772992631",
+     "turn": 6,
+     "said": "Beside St. Mary's Church.",
+     "read_by": "model",
+     "json": {
+      "answer": null,
+      "wants": null,
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": "Beside St. Mary's Church",
+      "day": null,
+      "slots": [],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    },
+    {
+     "call_id": "4da772992631",
+     "turn": 8,
+     "said": "Yes please.",
+     "read_by": "model",
+     "json": {
+      "answer": "yes",
+      "wants": null,
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "day": null,
+      "slots": [
+       "14-16"
+      ],
+      "sure": true,
+      "question": null,
+      "danger": false
+     }
+    }
+   ],
+   "waiting_for": null,
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "booked",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Booked before the calls",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": "Near City Hospital, gate number 2",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 11 to 1.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "day": "2026-12-31",
+      "do_not_call": true,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": "Water is not heating",
+      "landmark": "Near Hanuman temple, above the grocery shop",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 14,
+      "name": "Joseph D'Souza",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": "Water is leaking from the bottom of the geyser.",
+      "landmark": "Beside St. Mary's Church",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": 14
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     },
+     {
+      "id": "6b33fe17763ab14052e7b9fc",
+      "question": "How much will the repair cost?",
+      "call_id": "719f7cb7ab56",
+      "visit_id": 7,
+      "customer": "Vikram Mehta",
+      "reason": "Asked “How much will the repair cost?”. The FAQ and price list don’t answer that, so a person calls back.",
+      "urgent": false,
+      "settled": false
+     },
+     {
+      "id": "6b33fe24763ab14052e7b9fe",
+      "question": null,
+      "call_id": "18f605494c06",
+      "visit_id": 8,
+      "customer": "Pooja Bansal",
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "urgent": false,
+      "settled": false
+     }
+    ],
+    "next": 2
+   }
+  },
+  {
+   "visit_id": 2,
+   "name": "Rakesh Gupta",
+   "turns": [
+    {
+     "who": "customer",
+     "kind": "no_answer",
+     "text": ""
+    }
+   ],
+   "paths": [
+    [
+     "dial",
+     "listen"
+    ],
+    [
+     "listen",
+     "menu",
+     "decide",
+     "hang_up",
+     "ask_a_person"
+    ]
+   ],
+   "readings": [],
+   "waiting_for": "person",
+   "desk": {
+    "tomorrow": "2026-12-31",
+    "technicians": [
+     {
+      "id": 1,
+      "name": "Imran Khan",
+      "skills": [
+       "geyser",
+       "water_purifier",
+       "washing_machine"
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Sunita Rao",
+      "skills": [
+       "fridge",
+       "microwave"
+      ]
+     },
+     {
+      "id": 3,
+      "name": "Deepak Verma",
+      "skills": [
+       "washing_machine",
+       "geyser",
+       "water_purifier"
+      ]
+     }
+    ],
+    "visits": [
+     {
+      "id": 1,
+      "name": "Meera Joshi",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Fills with water but the drum doesn't spin",
+      "landmark": "Opposite the Sector 12 metro station",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 2,
+      "name": "Rakesh Gupta",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "11-13",
+      "technician_id": 1,
+      "reason": "Didn’t pick up, twice. On hold, so that nobody travels to a locked door.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": "Arun Pillai"
+     },
+     {
+      "id": 3,
+      "name": "Ananya Iyer",
+      "language": "en",
+      "appliance": "fridge",
+      "problem": "Lower part isn't cold at all",
+      "landmark": "Next to Green Park post office",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 2,
+      "reason": "Pressed 1, then said “Actually, I will not be home”. Moved to the day after tomorrow, 11 to 1.",
+      "day": "2027-01-01",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 4,
+      "name": "Harpreet Singh",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": "Food stays cold",
+      "landmark": "Behind the Shiv Mandir, blue gate",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 2,
+      "reason": "Said “Come sometime after lunch, maybe”, so was offered exact times. Moved to tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 5,
+      "name": "Farhan Ali",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Water leaking from the machine",
+      "landmark": "Behind Jama Masjid lane",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 3,
+      "reason": "Asked for tomorrow, 11 to 1, which was full. Moved to tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 6,
+      "name": "Lakshmi Nair",
+      "language": "en",
+      "appliance": "microwave",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "14-16",
+      "technician_id": 2,
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 7,
+      "name": "Vikram Mehta",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": "Shakes a lot when it spins",
+      "landmark": "Near City Hospital, gate number 2",
+      "status": "confirmed",
+      "slot": "11-13",
+      "technician_id": 3,
+      "reason": "Pressed 1. Keeps tomorrow, 11 to 1.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 8,
+      "name": "Pooja Bansal",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": null,
+      "landmark": null,
+      "status": "on_hold",
+      "slot": "16-18",
+      "technician_id": 3,
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "day": "2026-12-31",
+      "do_not_call": true,
+      "standby": null
+     },
+     {
+      "id": 9,
+      "name": "Suresh Yadav",
+      "language": "hi",
+      "appliance": "geyser",
+      "problem": "Water is not heating",
+      "landmark": "Near Hanuman temple, above the grocery shop",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 1,
+      "reason": "Pressed 1. Keeps tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 10,
+      "name": "Neha Kapoor",
+      "language": "en",
+      "appliance": "water_purifier",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 11,
+      "name": "Kavita Sharma",
+      "language": "hi",
+      "appliance": "fridge",
+      "problem": "Fridge door does not close properly",
+      "landmark": "In front of Kendriya Vidyalaya",
+      "status": "confirmed",
+      "slot": "09-11",
+      "technician_id": 2,
+      "reason": "Pressed 1. Takes tomorrow, 9 to 11.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 12,
+      "name": "Arun Pillai",
+      "language": "en",
+      "appliance": "washing_machine",
+      "problem": null,
+      "landmark": null,
+      "status": "cancelled",
+      "slot": null,
+      "technician_id": null,
+      "reason": null,
+      "day": null,
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 13,
+      "name": "Salma Sheikh",
+      "language": "hi",
+      "appliance": "washing_machine",
+      "problem": "Clothes remain dirty even after washing, soap does not come out",
+      "landmark": "Near vegetable market, yellow house",
+      "status": "confirmed",
+      "slot": "16-18",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 4 to 6.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     },
+     {
+      "id": 14,
+      "name": "Joseph D'Souza",
+      "language": "en",
+      "appliance": "geyser",
+      "problem": "Water is leaking from the bottom of the geyser.",
+      "landmark": "Beside St. Mary's Church",
+      "status": "confirmed",
+      "slot": "14-16",
+      "technician_id": 1,
+      "reason": "Pressed 1. Takes tomorrow, 2 to 4.",
+      "day": "2026-12-31",
+      "do_not_call": false,
+      "standby": null
+     }
+    ],
+    "waiting": [
+     {
+      "id": 1,
+      "name": "Kavita Sharma",
+      "appliance": "fridge",
+      "slots": [
+       "09-11",
+       "11-13",
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 11
+     },
+     {
+      "id": 2,
+      "name": "Arun Pillai",
+      "appliance": "washing_machine",
+      "slots": [
+       "11-13"
+      ],
+      "visit_id": null
+     },
+     {
+      "id": 3,
+      "name": "Salma Sheikh",
+      "appliance": "washing_machine",
+      "slots": [
+       "14-16",
+       "16-18"
+      ],
+      "visit_id": 13
+     },
+     {
+      "id": 4,
+      "name": "Joseph D'Souza",
+      "appliance": "geyser",
+      "slots": [
+       "11-13",
+       "14-16"
+      ],
+      "visit_id": 14
+     }
+    ],
+    "cases": [
+     {
+      "id": "6b33fe09763ab14052e7b9fb",
+      "question": null,
+      "call_id": "7244b0685c7c",
+      "visit_id": 6,
+      "customer": "Lakshmi Nair",
+      "reason": "Said “There's a burning smell coming from it when I switch it on”, which may be dangerous.",
+      "urgent": true,
+      "settled": false
+     },
+     {
+      "id": "6b33fe17763ab14052e7b9fc",
+      "question": "How much will the repair cost?",
+      "call_id": "719f7cb7ab56",
+      "visit_id": 7,
+      "customer": "Vikram Mehta",
+      "reason": "Asked “How much will the repair cost?”. The FAQ and price list don’t answer that, so a person calls back.",
+      "urgent": false,
+      "settled": false
+     },
+     {
+      "id": "6b33fe24763ab14052e7b9fe",
+      "question": null,
+      "call_id": "18f605494c06",
+      "visit_id": 8,
+      "customer": "Pooja Bansal",
+      "reason": "Said “Do not call me again”. They won’t be called again. They didn’t cancel, so a person decides about the visit.",
+      "urgent": false,
+      "settled": false
+     },
+     {
+      "id": "6b33fe4e763ab14052e7ba03",
+      "question": null,
+      "call_id": "20a3e81a8b27",
+      "visit_id": 2,
+      "customer": "Rakesh Gupta",
+      "reason": "Didn’t pick up, twice. On hold, so that nobody travels to a locked door.",
+      "urgent": false,
+      "settled": false
+     }
+    ],
+    "next": null
+   }
+  }
+ ]
+}

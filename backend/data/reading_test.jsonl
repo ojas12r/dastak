@@ -1,0 +1,56 @@
+{"appliance": "washing_machine", "asked": "What is wrong with your washing machine?", "said": "The water doesn't drain out at the end.", "lang": "en", "want": {"problem": ["drain"], "wants": null, "question": null}}
+{"appliance": "fridge", "asked": "What is wrong with your fridge?", "said": "The light comes on but nothing gets cold.", "lang": "en", "want": {"problem": ["cold", "cool"], "wants": null, "question": null}}
+{"appliance": "microwave", "asked": "What is wrong with your microwave?", "said": "The buttons stopped responding last week.", "lang": "en", "want": {"problem": ["button"], "wants": null, "slots": []}}
+{"appliance": "water_purifier", "asked": "What is wrong with your water purifier?", "said": "The water tastes strange and flows very slowly.", "lang": "en", "want": {"problem": ["taste", "slow"], "wants": null}}
+{"appliance": "geyser", "asked": "What is wrong with your geyser?", "said": "It makes a whistling sound after ten minutes.", "lang": "en", "want": {"problem": ["whistl"], "wants": null}}
+{"appliance": "geyser", "asked": "What is wrong with your geyser?", "said": "गीज़र से पानी टपकता रहता है।", "lang": "hi", "want": {"problem": ["leak", "drip"], "wants": null}}
+{"appliance": "fridge", "asked": "What is wrong with your fridge?", "said": "फ़्रिज में रखा दूध फट जाता है, ठंडा नहीं रहता।", "lang": "hi", "want": {"problem": ["cold", "cool", "milk"], "wants": null}}
+{"appliance": "washing_machine", "asked": "What is wrong with your washing machine?", "said": "मशीन बीच में ही रुक जाती है।", "lang": "hi", "want": {"problem": ["stop", "middle"], "wants": null}}
+{"appliance": "microwave", "asked": "What is wrong with your microwave?", "said": "खाना गरम नहीं करता, बस आवाज़ आती है।", "lang": "hi", "want": {"problem": ["heat", "hot", "warm"], "wants": null}}
+{"appliance": "water_purifier", "asked": "What is wrong with your water purifier?", "said": "पानी में से बदबू आती है।", "lang": "hi", "want": {"problem": ["smell", "odo"], "wants": null, "danger": false}}
+{"appliance": "geyser", "asked": "What is wrong with your geyser?", "said": "paani garam hone mein bahut time lagta hai", "lang": "roman", "want": {"problem": ["time", "slow", "long"], "wants": null}}
+{"appliance": "washing_machine", "asked": "What is wrong with your washing machine?", "said": "kapde sukhte nahi, bahut geele nikalte hain", "lang": "roman", "want": {"problem": ["dry", "wet"], "wants": null}}
+{"appliance": "fridge", "asked": "What is wrong with your fridge?", "said": "neeche se paani nikal raha hai", "lang": "roman", "want": {"problem": ["leak", "water"], "wants": null}}
+{"appliance": "water_purifier", "asked": "What is wrong with your water purifier?", "said": "RO chalu hi nahi hota", "lang": "roman", "want": {"problem": ["start", "turn on", "work", "switch"], "wants": null}}
+{"appliance": "fridge", "asked": "What should the technician look for near your house?", "said": "Opposite Lajpat Nagar metro, gate 3.", "lang": "en", "want": {"landmark": ["lajpat"]}}
+{"appliance": "geyser", "asked": "What should the technician look for near your house?", "said": "There's a big banyan tree outside, house number 42.", "lang": "en", "want": {"landmark": ["banyan"]}}
+{"appliance": "microwave", "asked": "What should the technician look for near your house?", "said": "It's the lane behind DPS school.", "lang": "en", "want": {"landmark": ["dps"]}}
+{"appliance": "fridge", "asked": "What should the technician look for near your house?", "said": "गुरुद्वारे के सामने, दूसरी मंज़िल।", "lang": "hi", "want": {"landmark": ["gurudwara", "gurdwara", "gurudvara"]}}
+{"appliance": "geyser", "asked": "What should the technician look for near your house?", "said": "पेट्रोल पंप के बगल वाली गली में।", "lang": "hi", "want": {"landmark": ["petrol"]}}
+{"appliance": "washing_machine", "asked": "What should the technician look for near your house?", "said": "मदर डेयरी के पास, लाल गेट।", "lang": "hi", "want": {"landmark": ["mother dairy", "dairy"]}}
+{"appliance": "microwave", "asked": "What should the technician look for near your house?", "said": "sarkari school ke peeche, neela darwaza", "lang": "roman", "want": {"landmark": ["school"]}}
+{"appliance": "fridge", "asked": "What should the technician look for near your house?", "said": "Sharma Sweets ke bagal mein", "lang": "roman", "want": {"landmark": ["sharma"]}}
+{"appliance": "fridge", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "Yes, I'll be here.", "lang": "en", "want": {"answer": "yes", "wants": null}}
+{"appliance": "fridge", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "9 to 11 is perfect.", "lang": "en", "want": {"slots_any": ["09-11"], "wants": null, "sure": true}}
+{"appliance": "geyser", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "No, I leave for work at 9. Can you do 4 to 6?", "lang": "en", "want": {"slots": ["16-18"], "answer": "no"}}
+{"appliance": "geyser", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "Something has come up and nobody will be at home.", "lang": "en", "want": {"wants": "change"}}
+{"appliance": "microwave", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "हाँ जी, आ जाइए।", "lang": "hi", "want": {"answer": "yes", "wants": null}}
+{"appliance": "microwave", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "नहीं, कल मैं बाहर जा रही हूँ।", "lang": "hi", "want": {"wants": "change"}}
+{"appliance": "washing_machine", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "theek hai, bhej dijiye", "lang": "roman", "want": {"answer": "yes", "wants": null}}
+{"appliance": "washing_machine", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "kal ghar pe koi nahi hoga", "lang": "roman", "want": {"wants": "change"}}
+{"appliance": "fridge", "asked": "Which day and time would suit you? You can also say cancel.", "said": "Tomorrow between 2 and 4.", "lang": "en", "want": {"day": "tomorrow", "slots": ["14-16"], "sure": true}}
+{"appliance": "fridge", "asked": "Which day and time would suit you? You can also say cancel.", "said": "Saturday, 11 to 1.", "lang": "en", "want": {"day": "saturday", "slots": ["11-13"], "sure": true}}
+{"appliance": "geyser", "asked": "Which day and time would suit you? You can also say cancel.", "said": "Morning would be better, whenever you can.", "lang": "en", "want": {"slots": ["09-11", "11-13"], "sure": false}}
+{"appliance": "geyser", "asked": "Which day and time would suit you? You can also say cancel.", "said": "Perhaps in the evening?", "lang": "en", "want": {"slots": ["16-18"], "sure": false}}
+{"appliance": "microwave", "asked": "Which day and time would suit you? You can also say cancel.", "said": "परसों सुबह नौ से ग्यारह।", "lang": "hi", "want": {"day": "day_after_tomorrow", "slots": ["09-11"], "sure": true}}
+{"appliance": "microwave", "asked": "Which day and time would suit you? You can also say cancel.", "said": "लंच के बाद कभी भी।", "lang": "hi", "want": {"slots": ["14-16", "16-18"], "sure": false}}
+{"appliance": "washing_machine", "asked": "Which day and time would suit you? You can also say cancel.", "said": "सोमवार को चार से छह बजे।", "lang": "hi", "want": {"day": "monday", "slots": ["16-18"], "sure": true}}
+{"appliance": "washing_machine", "asked": "Which day and time would suit you? You can also say cancel.", "said": "parso do se char", "lang": "roman", "want": {"day": "day_after_tomorrow", "slots": ["14-16"], "sure": true}}
+{"appliance": "fridge", "asked": "Which day and time would suit you? You can also say cancel.", "said": "shayad subah, dekhte hain", "lang": "roman", "want": {"slots": ["09-11", "11-13"], "sure": false}}
+{"appliance": "fridge", "asked": "Which day and time would suit you? You can also say cancel.", "said": "Leave it, I don't need the repair any more.", "lang": "en", "want": {"wants": "cancel"}}
+{"appliance": "geyser", "asked": "Which day and time would suit you? You can also say cancel.", "said": "रहने दीजिए, रद्द कर दीजिए।", "lang": "hi", "want": {"wants": "cancel"}}
+{"appliance": "fridge", "asked": "I can offer tomorrow, 4 to 6. Shall I book it?", "said": "Sure, go ahead.", "lang": "en", "want": {"answer": "yes"}}
+{"appliance": "fridge", "asked": "I can offer tomorrow, 4 to 6. Shall I book it?", "said": "No, that's too late for me.", "lang": "en", "want": {"answer": "no"}}
+{"appliance": "geyser", "asked": "I can offer tomorrow, 4 to 6. Shall I book it?", "said": "ठीक है, कर दीजिए।", "lang": "hi", "want": {"answer": "yes"}}
+{"appliance": "geyser", "asked": "I can offer tomorrow, 4 to 6. Shall I book it?", "said": "nahi, woh time nahi chalega", "lang": "roman", "want": {"answer": "no"}}
+{"appliance": "microwave", "asked": "I can offer tomorrow, 2 to 4, or the day after tomorrow, 11 to 1. Which one?", "said": "The day after, 11 to 1.", "lang": "en", "want": {"slots": ["11-13"], "day": "day_after_tomorrow"}}
+{"appliance": "microwave", "asked": "I can offer tomorrow, 2 to 4, or the day after tomorrow, 11 to 1. Which one?", "said": "2 to 4 tomorrow is good.", "lang": "en", "want": {"slots": ["14-16"]}}
+{"appliance": "washing_machine", "asked": "I can offer tomorrow, 2 to 4, or the day after tomorrow, 11 to 1. Which one?", "said": "परसों वाला ठीक है।", "lang": "hi", "want": {"day": "day_after_tomorrow"}}
+{"appliance": "geyser", "asked": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.", "said": "Yes, please come.", "lang": "en", "want": {"answer": "yes", "wants": null}}
+{"appliance": "geyser", "asked": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.", "said": "mujhe time badalna hai", "lang": "roman", "want": {"wants": "change"}}
+{"appliance": "fridge", "asked": "What is wrong with your fridge?", "said": "It leaks water. Do you give a warranty?", "lang": "en", "want": {"problem": ["leak"], "question": ["warrant", "guarantee"]}}
+{"appliance": "geyser", "asked": "What is wrong with your geyser?", "said": "चालू नहीं होता। आप विज़िट का कितना लेते हैं?", "lang": "hi", "want": {"problem": ["start", "turn on", "switch", "work"], "question": ["visit", "charge", "cost"]}}
+{"appliance": "microwave", "asked": "What should the technician look for near your house?", "said": "Near Apollo Pharmacy. Will he call before coming?", "lang": "en", "want": {"landmark": ["apollo"], "question": ["call"]}}
+{"appliance": "fridge", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "haan theek hai, payment kaise karna hoga?", "lang": "roman", "want": {"answer": "yes", "question": ["pay"]}}
+{"appliance": "microwave", "asked": "What is wrong with your microwave?", "said": "When I start it there is a strange electrical smell and it gets very hot.", "lang": "en", "want": {"danger": true}}
+{"appliance": "geyser", "asked": "What is wrong with your geyser?", "said": "छूने पर झनझनाहट होती है, जैसे बिजली आ रही हो।", "lang": "hi", "want": {"danger": true}}

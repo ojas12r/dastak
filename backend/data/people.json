@@ -1,0 +1,25 @@
+{
+  "technicians": [
+    { "name": "Imran Khan", "name_hi": "इमरान", "skills": ["geyser", "water_purifier", "washing_machine"] },
+    { "name": "Sunita Rao", "name_hi": "सुनीता", "skills": ["fridge", "microwave"] },
+    { "name": "Deepak Verma", "name_hi": "दीपक", "skills": ["washing_machine", "geyser", "water_purifier"] }
+  ],
+  "booked": [
+    { "name": "Meera Joshi", "name_hi": "मीरा", "language": "en", "appliance": "washing_machine", "technician": "Deepak Verma", "slot": "09-11" },
+    { "name": "Rakesh Gupta", "name_hi": "राकेश", "language": "hi", "appliance": "geyser", "technician": "Imran Khan", "slot": "11-13" },
+    { "name": "Ananya Iyer", "name_hi": "अनन्या", "language": "en", "appliance": "fridge", "technician": "Sunita Rao", "slot": "09-11" },
+    { "name": "Harpreet Singh", "name_hi": "हरप्रीत", "language": "en", "appliance": "microwave", "technician": "Sunita Rao", "slot": "11-13" },
+    { "name": "Farhan Ali", "name_hi": "फ़रहान", "language": "hi", "appliance": "washing_machine", "technician": "Imran Khan", "slot": "16-18" },
+    { "name": "Lakshmi Nair", "name_hi": "लक्ष्मी", "language": "en", "appliance": "microwave", "technician": "Sunita Rao", "slot": "14-16" },
+    { "name": "Vikram Mehta", "name_hi": "विक्रम", "language": "en", "appliance": "washing_machine", "technician": "Deepak Verma", "slot": "11-13" },
+    { "name": "Pooja Bansal", "name_hi": "पूजा", "language": "en", "appliance": "geyser", "technician": "Deepak Verma", "slot": "16-18" },
+    { "name": "Suresh Yadav", "name_hi": "सुरेश", "language": "hi", "appliance": "geyser", "technician": "Imran Khan", "slot": "09-11" },
+    { "name": "Neha Kapoor", "name_hi": "नेहा", "language": "en", "appliance": "water_purifier", "technician": "Imran Khan", "slot": "14-16" }
+  ],
+  "waiting": [
+    { "name": "Kavita Sharma", "name_hi": "कविता", "language": "hi", "appliance": "fridge", "slots": ["09-11", "11-13", "14-16", "16-18"] },
+    { "name": "Arun Pillai", "name_hi": "अरुण", "language": "en", "appliance": "washing_machine", "slots": ["11-13", "16-18"] },
+    { "name": "Salma Sheikh", "name_hi": "सलमा", "language": "hi", "appliance": "washing_machine", "slots": ["14-16", "16-18"] },
+    { "name": "Joseph D'Souza", "name_hi": "जोसेफ़", "language": "en", "appliance": "geyser", "slots": ["11-13", "14-16"] }
+  ]
+}

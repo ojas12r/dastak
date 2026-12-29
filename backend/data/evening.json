@@ -1,0 +1,64 @@
+{
+  "Meera Joshi": {
+    "menu": ["7", "1"],
+    "problem": ["It fills with water but the drum doesn't spin."],
+    "landmark": ["Opposite the Sector 12 metro station."],
+    "time": ["Yes, that's fine."]
+  },
+  "Rakesh Gupta": {"answers": false},
+  "Ananya Iyer": {
+    "menu": ["1"],
+    "problem": ["Actually, I will not be home.", "The freezer works but the lower part isn't cold at all."],
+    "time": ["Day after tomorrow, 11 to 1 would work.", "Yes, book it."],
+    "landmark": ["Next to Green Park post office."]
+  },
+  "Harpreet Singh": {
+    "menu": ["1"],
+    "problem": ["It runs but the food stays cold."],
+    "landmark": ["Behind the Shiv Mandir, blue gate."],
+    "time": ["Come sometime after lunch, maybe.", "Yes, okay."]
+  },
+  "Farhan Ali": {
+    "menu": ["3"],
+    "time": ["सुबह ग्यारह से एक के बीच आ जाइए।", "ठीक है, दो से चार बजे आ जाइए।"],
+    "problem": ["मशीन से पानी लीक हो रहा है।"],
+    "landmark": ["जामा मस्जिद के पीछे वाली गली।"]
+  },
+  "Lakshmi Nair": {
+    "menu": ["1"],
+    "problem": ["There's a burning smell coming from it when I switch it on."]
+  },
+  "Vikram Mehta": {
+    "menu": ["1"],
+    "problem": ["It shakes a lot when it spins. How much will the repair cost?"],
+    "landmark": ["Near City Hospital, gate number 2."],
+    "time": ["Yes, 11 to 1 is good."]
+  },
+  "Pooja Bansal": {"menu": ["Do not call me again."]},
+  "Suresh Yadav": {
+    "menu": ["1"],
+    "problem": ["गीज़र चालू होता है लेकिन पानी गरम नहीं होता।"],
+    "landmark": ["हनुमान मंदिर के पास, राशन की दुकान के ऊपर।"],
+    "time": ["हाँ, नौ से ग्यारह ठीक है।"]
+  },
+  "Neha Kapoor": {"menu": ["2"]},
+  "Kavita Sharma": {
+    "menu": ["1"],
+    "problem": ["fridge ka darwaza theek se band nahi hota"],
+    "landmark": ["Kendriya Vidyalaya ke saamne"],
+    "time": ["haan theek hai"]
+  },
+  "Arun Pillai": {"menu": ["2"]},
+  "Salma Sheikh": {
+    "menu": ["1"],
+    "problem": ["कपड़े धोने के बाद भी गंदे रहते हैं, साबुन नहीं निकलता।"],
+    "landmark": ["सब्ज़ी मंडी के पास, पीला मकान।"],
+    "time": ["जी, चार से छह ठीक रहेगा।"]
+  },
+  "Joseph D'Souza": {
+    "menu": ["1"],
+    "problem": ["Water is leaking from the bottom of the geyser."],
+    "landmark": ["Beside St. Mary's Church."],
+    "time": ["Yes please."]
+  }
+}

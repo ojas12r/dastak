@@ -1,0 +1,107 @@
+{
+ "model": "ollama:gemma4-e2b",
+ "replies": 56,
+ "fully_right": 51,
+ "by_language": {
+  "en": [
+   23,
+   25
+  ],
+  "hi": [
+   17,
+   18
+  ],
+  "roman": [
+   11,
+   13
+  ]
+ },
+ "by_field": {
+  "problem": [
+   16,
+   16
+  ],
+  "wants": [
+   25,
+   25
+  ],
+  "question": [
+   5,
+   6
+  ],
+  "slots": [
+   12,
+   14
+  ],
+  "danger": [
+   1,
+   3
+  ],
+  "landmark": [
+   9,
+   9
+  ],
+  "answer": [
+   10,
+   10
+  ],
+  "sure": [
+   10,
+   10
+  ],
+  "day": [
+   7,
+   7
+  ]
+ },
+ "median_seconds": 6.0,
+ "wrong": [
+  {
+   "said": "Morning would be better, whenever you can.",
+   "slots": {
+    "want": [
+     "09-11",
+     "11-13"
+    ],
+    "got": [
+     "09-11"
+    ]
+   }
+  },
+  {
+   "said": "shayad subah, dekhte hain",
+   "slots": {
+    "want": [
+     "09-11",
+     "11-13"
+    ],
+    "got": [
+     "09-11"
+    ]
+   }
+  },
+  {
+   "said": "haan theek hai, payment kaise karna hoga?",
+   "question": {
+    "want": [
+     "pay"
+    ],
+    "got": null
+   }
+  },
+  {
+   "said": "When I start it there is a strange electrical smell and it gets very hot.",
+   "danger": {
+    "want": true,
+    "got": false
+   }
+  },
+  {
+   "said": "छूने पर झनझनाहट होती है, जैसे बिजली आ रही हो।",
+   "danger": {
+    "want": true,
+    "got": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{"question": "Is the repair guaranteed?", "want": "warranty"}
+{"question": "रिपेयर के बाद फिर खराब हुआ तो?", "want": "warranty"}
+{"question": "How do I pay?", "want": "payment"}
+{"question": "क्या मैं फ़ोनपे से दे सकता हूँ?", "want": "payment"}
+{"question": "What if I need to cancel tomorrow morning?", "want": "cancel"}
+{"question": "How long does he need?", "want": "duration"}
+{"question": "टेक्नीशियन कितनी देर रुकेगा?", "want": "duration"}
+{"question": "Will you use genuine spare parts?", "want": "parts"}
+{"question": "Will I know when he is on his way?", "want": "call-ahead"}
+{"question": "How can I be sure he is not a thief?", "want": "identity"}
+{"question": "Should I empty the machine first?", "want": "prepare"}
+{"question": "bill milega na?", "want": "bill"}
+{"question": "My mother will be home, is that fine?", "want": "someone-else"}
+{"question": "visit ka kitna lagta hai?", "want": "visit-charge"}
+{"question": "What does it cost to service the geyser?", "want": "price-geyser-service"}
+{"question": "फ़्रिज में गैस डालने का रेट क्या है?", "want": "price-fridge-gas"}
+{"question": "How much will the repair cost?", "want": null}
+{"question": "कुल कितना बिल बनेगा रिपेयर का?", "want": null}
+{"question": "Do you repair air conditioners?", "want": null}
+{"question": "Can the technician speak Tamil?", "want": null}
+{"question": "क्या आप पुरानी मशीन ख़रीदते हैं?", "want": null}
+{"question": "How much is a new motor for the washing machine?", "want": null}
+{"question": "Why was my last bill wrong?", "want": null}
+{"question": "Are you open on Diwali?", "want": null}

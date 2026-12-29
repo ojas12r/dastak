@@ -1,0 +1,10 @@
+{
+ "menu": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+ "pressed_1": "Thank you, I’ve noted that. A few quick questions, so the technician comes prepared.",
+ "pressed_3": "Of course, let’s find a better time.",
+ "cancelled": "Your visit is cancelled, and there is nothing to pay. Goodbye.",
+ "hello": "Hello Meera. This is an automated call from Dastak Repairs about your washing machine visit tomorrow, 9 to 11.",
+ "ask_problem": "What is wrong with your washing machine?",
+ "ask_when": "Which day and time would suit you? You can also say cancel.",
+ "wrong_key": "Sorry, 7 isn’t one of the choices."
+}

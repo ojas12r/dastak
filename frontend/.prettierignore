@@ -1,0 +1,4 @@
+dist
+.ssr
+src/data
+package-lock.json

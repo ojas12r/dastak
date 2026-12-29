@@ -1,0 +1,81 @@
+:root {
+  --limewash: #dce5f5;
+  --paper: #f7f9fd;
+  --ink: #161d3f;
+  --soft: #505a80;
+  --line: #b9c5e0;
+  --indigo: #2a3a8c;
+  --lamp: #ffc23a;
+  --alarm: #d2342b;
+  --side: clamp(18px, 2.6vw, 48px);
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+body {
+  margin: 0;
+  background: var(--limewash);
+  color: var(--ink);
+  font:
+    420 18px/1.4 'Anek Latin Variable',
+    'Anek Devanagari Variable',
+    'Noto Sans Devanagari',
+    system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+pre {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+b {
+  font-weight: 640;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--indigo);
+  outline-offset: 2px;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.brand {
+  font-size: 27px;
+  font-weight: 700;
+  font-stretch: 112%;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}

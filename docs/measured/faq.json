@@ -1,0 +1,14 @@
+{
+ "model": "ollama:gemma4-e2b",
+ "answered_right": 16,
+ "answerable": 16,
+ "refused_right": 7,
+ "not_in_faq": 8,
+ "wrong": [
+  {
+   "question": "Why was my last bill wrong?",
+   "want": null,
+   "got": "bill"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"appliance": "fridge", "asked": "What is wrong with your fridge?", "said": "ice jam jaati hai andar", "lang": "roman", "want": {"problem": ["ice", "frost"]}}
+{"appliance": "geyser", "asked": "What is wrong with your geyser?", "said": "It trips the main switch every time.", "lang": "en", "want": {"problem": ["trip", "switch"]}}
+{"appliance": "microwave", "asked": "What is wrong with your microwave?", "said": "प्लेट घूमती नहीं है।", "lang": "hi", "want": {"problem": ["rotat", "turn", "spin", "plate"]}}
+{"appliance": "washing_machine", "asked": "What should the technician look for near your house?", "said": "State Bank ke upar wali building", "lang": "roman", "want": {"landmark": ["state bank"]}}
+{"appliance": "fridge", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "that works", "lang": "en", "want": {"answer": "yes"}}
+{"appliance": "fridge", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "nahi, dopahar mein do baje ke baad", "lang": "roman", "want": {"slots_any": ["14-16", "16-18"], "answer": "no"}}
+{"appliance": "geyser", "asked": "You are booked for tomorrow, 9 to 11. Does that suit you, or is another time better?", "said": "I have to go out tomorrow.", "lang": "en", "want": {"wants": "change"}}
+{"appliance": "geyser", "asked": "Which day and time would suit you? You can also say cancel.", "said": "kal hi aa jao, char se chhe", "lang": "roman", "want": {"day": "tomorrow", "slots": ["16-18"], "sure": true}}
+{"appliance": "fridge", "asked": "Which day and time would suit you? You can also say cancel.", "said": "anytime in the afternoon, I'm not sure", "lang": "en", "want": {"slots": ["14-16", "16-18"], "sure": false}}
+{"appliance": "fridge", "asked": "I can offer tomorrow, 4 to 6. Shall I book it?", "said": "चलेगा", "lang": "hi", "want": {"answer": "yes"}}
+{"appliance": "microwave", "asked": "I can offer tomorrow, 2 to 4, or the day after tomorrow, 11 to 1. Which one?", "said": "the first one", "lang": "en", "want": {"slots": ["14-16"]}}
+{"appliance": "microwave", "asked": "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.", "said": "I want to cancel", "lang": "en", "want": {"wants": "cancel"}}
+{"appliance": "washing_machine", "asked": "What is wrong with your washing machine?", "said": "It shakes badly when it spins. What will it cost?", "lang": "en", "want": {"problem": ["shak"], "question": ["cost"], "wants": null}}
+{"appliance": "washing_machine", "asked": "What is wrong with your washing machine?", "said": "आवाज़ बहुत करती है, और वारंटी मिलेगी क्या?", "lang": "hi", "want": {"problem": ["nois", "sound", "loud"], "question": ["warrant", "guarantee"], "wants": null}}
