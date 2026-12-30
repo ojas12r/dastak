@@ -1,0 +1,48 @@
+# Makes the two LangSmith traces with an open model and saves their links in docs/traces.md.
+# Needs one repository secret, LANGSMITH_API_KEY. Start it by hand from the Actions tab.
+name: Traces
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+jobs:
+  traces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_PASSWORD: postgres, POSTGRES_DB: dastak }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 2s --health-retries 20
+      mongo:
+        image: mongo:8
+        ports: ["27017:27017"]
+    env:
+      MODEL: ollama:gemma4:e2b
+      EMBEDDINGS: ollama:embeddinggemma
+    defaults: { run: { working-directory: backend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: backend/requirements*.txt }
+      - run: pip install -r requirements.txt
+      - name: Start the model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          ollama pull gemma4:e2b
+          ollama pull embeddinggemma
+      - name: Try one call first
+        run: python -m dastak.cases 5
+      - name: Make the traces
+        run: python -m dastak.traces
+        env:
+          LANGSMITH_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
+      - name: Save the links
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ../docs/traces.md
+          git commit -m "Add the LangSmith trace links"
+          git push

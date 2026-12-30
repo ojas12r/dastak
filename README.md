@@ -4,6 +4,8 @@ Phones customers the evening before a repair visit, in Hindi or English, and bui
 
 ![A painted wall at dusk with the name Dastak, a wooden door, and a red phone ringing beside it](docs/screenshot.jpg)
 
+**[See it live](https://dastak-mu.vercel.app)**. The live desk replays a recorded evening. To take calls yourself, run it as below.
+
 Built in two days for Shramii's AI/ML internship assignment, by Ojas Raghav. I used AI coding tools, as the assignment allows.
 
 **The idea:** the model only reads what people say. Plain code decides what happens, and PostgreSQL refuses what must never happen.
@@ -109,7 +111,7 @@ A move is a single `UPDATE`. If someone else took the slot a moment ago, Postgre
 
 ## Traces (LangSmith)
 
-Put `LANGSMITH_API_KEY` in `.env` and run `python -m dastak.traces`. It makes one good call and one failed call, shares both, and writes the links to `docs/traces.md`. In the failed one the model can't be reached: the run is marked as an error, and the customer still ends up with a person and keeps the slot. A `GraphInterrupt` on `listen` isn't a failure. It is the graph waiting for a reply.
+Put `LANGSMITH_API_KEY` in `.env` and run `python -m dastak.traces`. It makes one good call and one failed call, shares both, and writes the links to `docs/traces.md`. The [Traces workflow](.github/workflows/traces.yml) does the same on GitHub, with an open model. In the failed one the model can't be reached: the run is marked as an error, and the customer still ends up with a person and keeps the slot. A `GraphInterrupt` on `listen` isn't a failure. It is the graph waiting for a reply.
 
 ## Does it work?
 
