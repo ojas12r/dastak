@@ -93,23 +93,32 @@ I don't have the answer to that, and I won't
 02:03.535 --> 02:06.000
 guess. Someone from our team will call you about it.
 
-02:06.750 --> 02:10.766
-Postgres holds the schedule, and refuses to put two visits in one
+02:06.750 --> 02:09.800
+These are the Postgres tables. The schedule allows
 
-02:10.766 --> 02:14.783
-slot. Twenty people tried at the same moment, and one got it.
+02:09.800 --> 02:12.851
+one visit for each technician, day and slot.
 
-02:14.783 --> 02:18.800
-Mongo holds the transcripts, and the reason for every choice.
+02:13.701 --> 02:16.304
+This query lists tomorrow by technician.
 
-02:19.650 --> 02:23.285
+02:18.254 --> 02:22.755
+Twenty people tried to book one slot at the same moment, and one got it.
+
+02:23.505 --> 02:26.748
+Mongo holds the transcripts, and the reason for every
+
+02:26.748 --> 02:29.990
+choice. This query finds the cases for a person.
+
+02:30.940 --> 02:34.575
 Underneath, three agents share one LangGraph flow. The model
 
-02:23.285 --> 02:26.920
+02:34.575 --> 02:38.210
 only reads what people say. Rules decide the rest.
 
-02:27.670 --> 02:31.100
+02:38.960 --> 02:42.390
 And this is how it would plug into a booking platform.
 
-02:32.650 --> 02:35.530
+02:43.940 --> 02:46.820
 Dastak. It calls before the technician knocks.

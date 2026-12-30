@@ -4,7 +4,7 @@ Phones customers the evening before a repair visit, in Hindi or English, and bui
 
 ![A painted wall at dusk with the name Dastak, a wooden door, and a red phone ringing beside it](docs/screenshot.jpg)
 
-**[See it live](https://dastak-mu.vercel.app)** or **[watch the demo](https://dastak-mu.vercel.app/demo/index.html)** (2 min 38 s). The live desk replays a recorded evening. To take calls yourself, run it as below.
+**[See it live](https://dastak-mu.vercel.app)** or **[watch the demo](https://dastak-mu.vercel.app/demo/index.html)** (2 min 49 s). The live desk replays a recorded evening. To take calls yourself, run it as below.
 
 Built in two days for Shramii's AI/ML internship assignment, by Ojas Raghav. I used AI coding tools, as the assignment allows.
 
