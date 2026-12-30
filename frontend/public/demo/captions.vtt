@@ -1,124 +1,127 @@
 WEBVTT
 
-00:01.000 --> 00:03.880
+00:00.500 --> 00:06.100
+Hi, I'm Ojas Raghav. This is Dastak, my project for Shramii.
+
+00:06.800 --> 00:09.680
 Dastak phones customers the evening before a
 
-00:03.880 --> 00:06.760
+00:09.680 --> 00:12.559
 repair visit, and builds tomorrow's schedule.
 
-00:08.900 --> 00:12.665
+00:14.700 --> 00:18.465
 Hello Meera. This is an automated call from Dastak Repairs
 
-00:12.665 --> 00:16.430
+00:18.465 --> 00:22.230
 about your washing machine visit tomorrow, 9 to 11.
 
-00:16.600 --> 00:21.310
+00:22.400 --> 00:27.110
 Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
 
-00:22.400 --> 00:25.854
+00:28.200 --> 00:31.655
 Thank you, I've noted that. A few quick questions, so the
 
-00:25.854 --> 00:29.310
+00:31.655 --> 00:35.110
 technician comes prepared. What is wrong with your washing machine?
 
-00:29.600 --> 00:34.870
+00:35.400 --> 00:40.670
 Every door is a customer. Each floor is a technician, and each column is a time.
 
-00:35.400 --> 00:39.305
+00:41.199 --> 00:45.105
 This is a real evening. Fifteen calls. Lamps come on, doors
 
-00:39.305 --> 00:43.210
+00:45.105 --> 00:49.010
 change places, and people from the waiting list move in.
 
-00:48.400 --> 00:51.215
+00:54.199 --> 00:57.015
 By morning, eight visits are confirmed, three wait for
 
-00:51.215 --> 00:54.030
+00:57.015 --> 00:59.830
 a person, and one slot is still free.
 
-00:55.200 --> 00:59.890
+01:01.000 --> 01:05.690
 Here is the live system. I play the customer. Case one: a wrong key.
 
-01:00.640 --> 01:04.205
+01:06.440 --> 01:10.005
 Sorry, 7 isn't one of the choices. Press 1 to
 
-01:04.205 --> 01:07.770
+01:10.005 --> 01:13.570
 confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
 
-01:08.219 --> 01:12.829
+01:14.019 --> 01:18.629
 It's saved, and she gets another try. Case four: Harpreet is vague.
 
-01:13.379 --> 01:15.239
+01:19.179 --> 01:21.039
 Come sometime after lunch, maybe.
 
-01:16.189 --> 01:19.109
+01:21.989 --> 01:24.909
 I can do tomorrow, 4 to 6. Shall I book it?
 
-01:19.459 --> 01:20.399
+01:25.259 --> 01:26.199
 Yes, okay.
 
-01:21.449 --> 01:25.259
+01:27.249 --> 01:31.059
 It never guesses. 2 to 4 was taken, so it offered the
 
-01:25.259 --> 01:29.070
+01:31.059 --> 01:34.869
 only time after lunch that was open, and moved him after a
 
-01:29.070 --> 01:32.880
+01:34.869 --> 01:38.679
 yes. His old slot goes to Kavita, from the waiting list.
 
-01:33.529 --> 01:36.449
+01:39.329 --> 01:42.249
 Case six, in Hindi. A burning smell.
 
-01:36.799 --> 01:38.999
+01:42.599 --> 01:44.799
 उसमें से जलने की बू आ रही है
 
-01:39.950 --> 01:46.010
+01:45.750 --> 01:51.810
 अगर सुरक्षित हो तो इसे अभी दीवार के स्विच से बंद कर दीजिए, और दोबारा मत चलाइए।
 
-01:46.260 --> 01:50.375
+01:52.060 --> 01:56.175
 A fixed rule catches that before the model runs. The graph stops here,
 
-01:50.375 --> 01:54.490
+01:56.175 --> 02:00.290
 until a person decides. I keep the visit, and it carries on.
 
-01:55.140 --> 01:57.570
+02:00.940 --> 02:03.370
 Case seven: a price it doesn't know.
 
-01:57.920 --> 02:00.120
+02:03.720 --> 02:05.920
 How much will the repair cost?
 
-02:01.070 --> 02:03.535
+02:06.869 --> 02:09.334
 I don't have the answer to that, and I won't
 
-02:03.535 --> 02:06.000
+02:09.334 --> 02:11.799
 guess. Someone from our team will call you about it.
 
-02:06.750 --> 02:09.800
+02:12.549 --> 02:15.600
 These are the Postgres tables. The schedule allows
 
-02:09.800 --> 02:12.851
+02:15.600 --> 02:18.651
 one visit for each technician, day and slot.
 
-02:13.701 --> 02:16.304
+02:19.501 --> 02:22.103
 This query lists tomorrow by technician.
 
-02:18.254 --> 02:22.755
+02:24.054 --> 02:28.555
 Twenty people tried to book one slot at the same moment, and one got it.
 
-02:23.505 --> 02:26.748
+02:29.305 --> 02:32.548
 Mongo holds the transcripts, and the reason for every
 
-02:26.748 --> 02:29.990
+02:32.548 --> 02:35.790
 choice. This query finds the cases for a person.
 
-02:30.940 --> 02:34.575
+02:36.740 --> 02:40.375
 Underneath, three agents share one LangGraph flow. The model
 
-02:34.575 --> 02:38.210
+02:40.375 --> 02:44.010
 only reads what people say. Rules decide the rest.
 
-02:38.960 --> 02:42.390
+02:44.760 --> 02:48.190
 And this is how it would plug into a booking platform.
 
-02:43.940 --> 02:46.820
+02:49.740 --> 02:52.620
 Dastak. It calls before the technician knocks.
