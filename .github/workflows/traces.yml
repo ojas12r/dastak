@@ -31,6 +31,7 @@ jobs:
       - name: Start the model
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
+          until curl -fs localhost:11434/api/version; do sleep 1; done
           ollama pull gemma4:e2b
           ollama pull embeddinggemma
       - name: Try one call first

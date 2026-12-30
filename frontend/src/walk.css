@@ -83,6 +83,17 @@ html:not(.live) .bar {
   height: 100%;
   object-fit: cover;
 }
+/* Narrower than the picture: keep the painted name whole, or on phones, the door and the telephone */
+@media (max-aspect-ratio: 8/5) {
+  #top .chapter:first-child .stage > img {
+    object-position: 0;
+  }
+}
+@media (max-aspect-ratio: 7/8) {
+  #top .chapter:first-child .stage > img {
+    object-position: 100%;
+  }
+}
 .beat > * + * {
   margin-top: 22px;
 }

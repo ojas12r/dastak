@@ -1,0 +1,115 @@
+WEBVTT
+
+00:01.000 --> 00:03.880
+Dastak phones customers the evening before a
+
+00:03.880 --> 00:06.760
+repair visit, and builds tomorrow's schedule.
+
+00:08.900 --> 00:12.665
+Hello Meera. This is an automated call from Dastak Repairs
+
+00:12.665 --> 00:16.430
+about your washing machine visit tomorrow, 9 to 11.
+
+00:16.600 --> 00:21.310
+Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+
+00:22.400 --> 00:25.854
+Thank you, I've noted that. A few quick questions, so the
+
+00:25.854 --> 00:29.310
+technician comes prepared. What is wrong with your washing machine?
+
+00:29.600 --> 00:34.870
+Every door is a customer. Each floor is a technician, and each column is a time.
+
+00:35.400 --> 00:39.305
+This is a real evening. Fifteen calls. Lamps come on, doors
+
+00:39.305 --> 00:43.210
+change places, and people from the waiting list move in.
+
+00:48.400 --> 00:51.215
+By morning, eight visits are confirmed, three wait for
+
+00:51.215 --> 00:54.030
+a person, and one slot is still free.
+
+00:55.200 --> 00:59.890
+Here is the live system. I play the customer. Case one: a wrong key.
+
+01:00.640 --> 01:04.205
+Sorry, 7 isn't one of the choices. Press 1 to
+
+01:04.205 --> 01:07.770
+confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+
+01:08.219 --> 01:12.829
+It's saved, and she gets another try. Case four: Harpreet is vague.
+
+01:13.379 --> 01:15.239
+Come sometime after lunch, maybe.
+
+01:16.189 --> 01:19.109
+I can do tomorrow, 4 to 6. Shall I book it?
+
+01:19.459 --> 01:20.399
+Yes, okay.
+
+01:21.449 --> 01:25.259
+It never guesses. 2 to 4 was taken, so it offered the
+
+01:25.259 --> 01:29.070
+only time after lunch that was open, and moved him after a
+
+01:29.070 --> 01:32.880
+yes. His old slot goes to Kavita, from the waiting list.
+
+01:33.529 --> 01:36.449
+Case six, in Hindi. A burning smell.
+
+01:36.799 --> 01:38.999
+उसमें से जलने की बू आ रही है
+
+01:39.950 --> 01:46.010
+अगर सुरक्षित हो तो इसे अभी दीवार के स्विच से बंद कर दीजिए, और दोबारा मत चलाइए।
+
+01:46.260 --> 01:50.375
+A fixed rule catches that before the model runs. The graph stops here,
+
+01:50.375 --> 01:54.490
+until a person decides. I keep the visit, and it carries on.
+
+01:55.140 --> 01:57.570
+Case seven: a price it doesn't know.
+
+01:57.920 --> 02:00.120
+How much will the repair cost?
+
+02:01.070 --> 02:03.535
+I don't have the answer to that, and I won't
+
+02:03.535 --> 02:06.000
+guess. Someone from our team will call you about it.
+
+02:06.750 --> 02:10.766
+Postgres holds the schedule, and refuses to put two visits in one
+
+02:10.766 --> 02:14.783
+slot. Twenty people tried at the same moment, and one got it.
+
+02:14.783 --> 02:18.800
+Mongo holds the transcripts, and the reason for every choice.
+
+02:19.650 --> 02:23.285
+Underneath, three agents share one LangGraph flow. The model
+
+02:23.285 --> 02:26.920
+only reads what people say. Rules decide the rest.
+
+02:27.670 --> 02:31.100
+And this is how it would plug into a booking platform.
+
+02:32.650 --> 02:35.530
+Dastak. It calls before the technician knocks.
