@@ -22,6 +22,7 @@ jobs:
     env:
       MODEL: ollama:gemma4:e2b
       EMBEDDINGS: ollama:embeddinggemma
+      OLLAMA_HOST: http://127.0.0.1:11434
     defaults: { run: { working-directory: backend } }
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +32,9 @@ jobs:
       - name: Start the model
         run: |
           curl -fsSL https://ollama.com/install.sh | sh
-          until curl -fs localhost:11434/api/version; do sleep 1; done
+          sudo systemctl stop ollama || true
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          timeout 60 sh -c 'until curl -fsS http://127.0.0.1:11434/api/version; do sleep 1; done' || { cat /tmp/ollama.log; exit 1; }
           ollama pull gemma4:e2b
           ollama pull embeddinggemma
       - name: Try one call first
